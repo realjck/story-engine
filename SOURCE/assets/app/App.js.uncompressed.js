@@ -21131,6 +21131,7 @@ define(['engine/Player',
     'util/CanvasTransition',
     'animator/Voice',
     'animator/Button',
+    'animator/StorePosition',
     'exports'
   ], function (
     Player,
@@ -21156,6 +21157,7 @@ define(['engine/Player',
     CanvasTransition,
     Voice,
     Button,
+    StorePosition,
     exports
     ) {
 

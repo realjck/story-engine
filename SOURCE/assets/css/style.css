@@ -166,6 +166,13 @@ SR SPECIFIC
   background-color: #000;
 }
 
+#sr-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: #202020;
+}
+
 #sr-text br {
   display: contents;
 }

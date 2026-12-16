@@ -189,8 +189,9 @@ SR SPECIFIC
 }
 
 #module_sr .btn-primary:focus, #module_sr .btn-primary:hover {
-  background-color: #c0392b;
-  border-color: #c0392b;
+  background-color: #1f6fa8;
+  border-color: #3aa8e0;
+  box-shadow: 0 0 0 1px #3aa8e0; /* 2px ring with the 1px border, no layout shift */
 }
 
 h2, h3, h4, h5, h6 {
@@ -268,8 +269,9 @@ BOOTSTRAP OVERRIDES
 }
 
 .btn:hover, .btn:active:focus, .btn-primary:hover, .btn-primary:focus {
-  background-color: #c0392b;
-  border-color: #c0392b;
+  background-color: #1f6fa8;
+  border-color: #3aa8e0;
+  box-shadow: 0 0 0 1px #3aa8e0; /* 2px ring with the 1px border, no layout shift */
   color: #ecf0f1;
 }
 
@@ -336,7 +338,7 @@ input[type="radio"] + .label-text:before{
 
 input[type="radio"]:checked + .label-text:before{
   content: "\f192";
-  color: #c0392b;
+  color: #3aa8e0;
   animation: effect 250ms ease-in;
 }
 
@@ -367,8 +369,8 @@ input[type="radio"]:disabled + .label-text:before{
 }
 
 .question-block:focus-within {
-  border-color: #c0392b;
-  box-shadow: 0 0 0 4px rgba(192,57,43,0.14);
+  border-color: #3aa8e0;
+  box-shadow: 0 0 0 4px rgba(58,168,224,0.14);
 }
 
 legend#sr-quiz-question {
@@ -396,7 +398,7 @@ legend#sr-quiz-question {
   color: white;
 }
 .btn-custom:hover, .btn-custom:focus-within {
-  background-color: #c0392b;
+  background-color: #1f6fa8;
   color: white;
 }
 

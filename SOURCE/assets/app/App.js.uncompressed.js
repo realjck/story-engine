@@ -17319,7 +17319,7 @@ define(['util/ResponsiveScale', 'util/JsonHandler', 'animator/Tween', 'animator/
     $("#sr-quiz").show();
     setTimeout(function(){
       $("#sr-quiz-question").html(backTrim(quiz[0]));
-      $("#sr-quiz-question").focus();
+      $("#sr-quiz input[type=radio]:visible").first().focus();
     }, 50);
 
 

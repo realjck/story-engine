@@ -80,7 +80,7 @@ File `SOURCE/Animate.fla`
 
 Within Adobe Animate, the library consolidates UI-related elements within a designated __elements subdirectory. Characters and scene elements are situated both at the root level and in their respective directories. For optimal project organization when utilizing custom graphics, it is advisable to streamline the library by removing all root-level elements, with the exception of the __elements directory.
 
-![screenshot](./presentation-version-history/screenshot1.jpg "screenshot"){width=100} 
+![screenshot](./presentation-version-history/screenshot1.jpg "screenshot")
 
 To ensure proper preparation of custom scenes in Adobe Animate, it is imperative to maintain consistent nomenclature across three key components for the scenes MovieClips:
 
@@ -121,8 +121,8 @@ Syntax	| Description
 `VIDEO_myvideo` | plays the video assets/videos/myvideo.mp4 (recommended format: 1280x640, .mp4 (h264), around 700kbs)
 `DECOR:______` | allows a transition of the background within a chapter
 `DECOR:______,FADE:true` | same as above but with a fade-in effect to black
-`SURMESURE_myactivity` | Go to frame labelled 'myactivity' on main timeline and play app/myactivity.js — cf. 'SURMESURE' examples in app/ fodler
-`SURMESUREONSCENE_myactivity` | Allows activity on current scene with playing app/myactivity.js — cf. 'SURMESUREonSCENE' example in app/ fodler
+`SURMESURE_myactivity` | Go to frame labelled 'myactivity' on main timeline and play app/myactivity.js — cf. 'SURMESURE' examples in app/ folder
+`SURMESUREONSCENE_myactivity` | Allows activity on current scene with playing app/myactivity.js — cf. 'SURMESUREonSCENE' example in app/ folder
 
 ### 'perso' column:
 
@@ -133,11 +133,11 @@ Syntax	| Description
 `{all}`	|	lip synchronization of the sound on all characters in the scene (chorus)
 `{none}`	|	no lip synchronization (e.g., sound effect)
 
-### 'anim' column (optionnal):
+### 'anim' column (optional):
 
 You can specify here the label in Adobe Animate that corresponds to the character animation to play during the dialogue. If no animation is specified in this column (i.e. in the whole story), all animations will be played randomly.
 
-### 'script' column (optionnal):
+### 'script' column (optional):
 
 Possibility to add JS script in the 4th column of the STORY sheet. Example: `Tween.init(scene.pot_de_fleur, {pop:true})` - the keyword 'scene' corresponds to the MovieClip of the current scene
 
@@ -249,7 +249,7 @@ In the case of multi-language (__Langs size > 1), several Excel files must be in
 ### Make sure that `index.html` is in production mode
 
 ~~~~
-!-- to modify for prod -->
+<!-- to modify for prod -->
 <!-- <script src="assets/app_src/config/dojoConfig.js"></script> -->
 <!-- <script data-dojo-config="async: true" src="assets/app_src/dojo/dojo/dojo.js"></script> -->
 <script data-dojo-config="async: true" src="assets/app/App.js"></script>
@@ -302,7 +302,7 @@ Package folder in `app_src/` | Description
 ### Comment/Uncomment these lines in `index.html` to switch between development and production mode:
 
 ~~~~
-!-- to modify for prod -->
+<!-- to modify for prod -->
 <!-- <script src="assets/app_src/config/dojoConfig.js"></script> -->
 <!-- <script data-dojo-config="async: true" src="assets/app_src/dojo/dojo/dojo.js"></script> -->
 <script data-dojo-config="async: true" src="assets/app/App.js"></script>

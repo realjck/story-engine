@@ -247,8 +247,20 @@ label{
 BOOTSTRAP OVERRIDES
 */
 .bootstrap-dialog.type-primary .modal-header {
-  background-color: #383838;
+  background-color: #11263a;
   color: #ecf0f1;
+}
+
+.bootstrap-dialog .modal-header .close {
+  color: #ecf0f1;
+  text-shadow: none;
+  opacity: 0.7;
+}
+
+.bootstrap-dialog .modal-header .close:hover,
+.bootstrap-dialog .modal-header .close:focus {
+  color: #fff;
+  opacity: 1;
 }
 
 .modal-footer {

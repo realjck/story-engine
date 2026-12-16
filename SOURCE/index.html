@@ -15,20 +15,20 @@ Ce logiciel est distribué sous la licence GNU GPL v3. Pour plus d'informations,
   <link rel="stylesheet" type="text/css" href="assets/libs/fontawesome/css/font-awesome.min.css" />
   <link rel="stylesheet" type="text/css" href="assets/css/style.css" />
   <style>
-  
+
     #loader {
       position: absolute;
       width: 150px;
       left: calc(50vw - 75px);
       top: calc(50vh - 75px);
     }
-  
+
     @keyframes spin {
       to {
       transform: rotate(360deg);
       }
     }
-    
+
     @keyframes spin2 {
       0% {
       stroke-dasharray: 1, 800;
@@ -43,7 +43,7 @@ Ce logiciel est distribué sous la licence GNU GPL v3. Pour plus d'informations,
       stroke-dashoffset: -800px;
       }
     }
-    
+
     .spin2 {
       transform-origin: center;
       animation: spin2 1.5s ease-in-out infinite,
@@ -67,12 +67,39 @@ Ce logiciel est distribué sous la licence GNU GPL v3. Pour plus d'informations,
     <div class="col-xs-12 col-sm-10 col-sm-offset-1 col-lg-8 col-lg-offset-2">
       <div class="row">
         <div class="jumbotron">
-          <p id="launch1"></p>
-          <h1 id="titre"></h1>
-          <p id="launch2"></p>
-          <p id="launch3"></p>
-          <button class="btn btn-primary btn-lg" id="launch_sr" role="button"><span></span><img src="assets/images/access_sr_icon.png"></button>
-          <button class="btn btn-primary btn-lg" id="launch_classique" role="button"><span></span><img src="assets/images/access_classic_icon.png"></button>
+          <p data-text="launch1"></p>
+          <h1 id="titre" data-text="titre"></h1>
+          <p id="launch2" data-text="launch2"></p>
+          <div class="launch-cards">
+            <div class="launch-card launch-card-sr">
+              <span class="launch-badge" data-text="launch_sr_badge"></span>
+              <div class="launch-card-header">
+                <img src="assets/images/icon_screenreader.png" alt="">
+                <div>
+                  <h2 data-text="launch_sr_title"></h2>
+                  <p data-text="launch_sr_desc"></p>
+                </div>
+              </div>
+              <button type="button" class="launch-button" id="launch_sr">
+                <span data-text="launch_sr_bt"></span>
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+            <div class="launch-card launch-card-classique">
+              <span class="launch-badge" data-text="launch_classique_badge"></span>
+              <div class="launch-card-header">
+                <img src="assets/images/icon_classique.png" alt="">
+                <div>
+                  <h2 data-text="launch_classique_title"></h2>
+                  <p data-text="launch_classique_desc"></p>
+                </div>
+              </div>
+              <button type="button" class="launch-button" id="launch_classique">
+                <span data-text="launch_classique_bt"></span>
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></svg>
+              </button>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -133,7 +160,7 @@ Ce logiciel est distribué sous la licence GNU GPL v3. Pour plus d'informations,
           </svg>
           <svg id="iconPause" class="icon-hidden" viewBox="0 0 24 24">
             <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
-          </svg> 
+          </svg>
         </button>
         <button type="button" class="btn btn-custom" id="btnNext" title="Passer à la suite">
           <svg viewBox="0 0 24 24">

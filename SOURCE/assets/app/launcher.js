@@ -74,12 +74,12 @@ var canvas, stage, exportRoot, anim_container, dom_overlay_container, fnStartAni
   // lib=comp.getLibrary();
   // var ss=comp.getSpriteSheet();
   // exportRoot = new lib.animate();
-  // stage = new lib.Stage(canvas); 
+  // stage = new lib.Stage(canvas);
   // fnStartAnimation = function() {
     // stage.addChild(exportRoot);
     // createjs.Ticker.framerate = lib.properties.fps;
     // createjs.Ticker.addEventListener("tick", stage);
-  // }      
+  // }
   // AdobeAn.compositionLoaded(lib.properties.id);
   // fnStartAnimation();
 // }
@@ -97,8 +97,8 @@ function init() {
   loader.loadManifest(lib.properties.manifest);
 }
 function handleFileLoad(evt, comp) {
-  var images=comp.getImages();  
-  if (evt && (evt.item.type == "image")) { images[evt.item.id] = evt.result; }  
+  var images=comp.getImages();
+  if (evt && (evt.item.type == "image")) { images[evt.item.id] = evt.result; }
 }
 function handleComplete(evt,comp) {
   lib=comp.getLibrary();
@@ -110,12 +110,12 @@ function handleComplete(evt,comp) {
   }
   exportRoot = new lib.animate();
   stage = new lib.Stage(canvas);
-  stage.enableMouseOver();  
+  stage.enableMouseOver();
   fnStartAnimation = function() {
     stage.addChild(exportRoot);
     createjs.Ticker.framerate = lib.properties.fps;
     createjs.Ticker.addEventListener("tick", stage);
-  }     
+  }
   AdobeAn.compositionLoaded(lib.properties.id);
   fnStartAnimation();
 }
@@ -141,18 +141,18 @@ function launch(){
     if (__Langs.length > 1){
       for (var i=0; i<__Langs.length; i++){
         var lg = __Langs[i];
-        
+
         $("#select_lang").append('<div id="btlang_'+lg+'" class="lang_button"></div>');
-        
+
         $("#btlang_"+lg).css("background-image", 'url("assets/images/langs/'+lg+'.png"');
-        
+
         $("#btlang_"+lg).lang = lg;
-        
+
         $("#btlang_"+lg).on("click", function(e){
-          
+
           var l = e.currentTarget.id.substr(-2);
           __lang = l;
-          
+
           __ExcelName = __ExcelName.substr(0,__ExcelName.length-4) + "-" + l + ".xls";
           $("#select_lang").hide();
           checkSR();
@@ -171,16 +171,12 @@ function launch(){
 function checkSR() {
   if (__srVersion) {
     // show SR texts
-    $("#titre").text(__gtexts[__lang].titre);
-    $("#launch1").text(__gtexts[__lang].launch1);
-    $("#launch2").text(__gtexts[__lang].launch2);
-    $("#launch3").text(__gtexts[__lang].launch3);
-    $("#launch_sr > span").text(__gtexts[__lang].launch_bt1);
-    $("#launch_classique > span").text(__gtexts[__lang].launch_bt2);
+    $("#landing_page [data-text]").each(function(){
+      $(this).text(__gtexts[__lang][$(this).attr("data-text")]);
+    });
 
     $("#loader").hide();
     $("#landing_page").fadeIn(1000);
-    
 
     $("#launch_sr").on("click", function(e){
       $("#landing_page").hide();
@@ -209,11 +205,11 @@ function launchModule(){
   $("#module_classique").show();
   $("body").css("overflow", "hidden");
   $("body").css("background-color", "#202020");
-  
+
   if (__scorm){
     document.body.onunload = pipwerks.SCORM.quit;
   }
-  
+
   init();
   if (window.performance != undefined){
     var loading_timer;

@@ -17234,6 +17234,7 @@ define(['util/ResponsiveScale', 'util/JsonHandler', 'animator/Tween', 'animator/
 
     $("#sr-text").html(backTrim(_screen.contenu));
     $("#sr-text").show();
+    window.scrollTo(0, 0);
 
     playScreenSounds(showBt);
   }
@@ -17247,6 +17248,7 @@ define(['util/ResponsiveScale', 'util/JsonHandler', 'animator/Tween', 'animator/
     setTimeout(function(){
       $("#sr-text").html(backTrim(_screen.contenu));
       $("#sr-text").focus();
+      window.scrollTo(0, 0);
       $("#sr-text").focusout(function(){
         $("#sr-text").off('focusout');
         $("#sr-btnext").focus();

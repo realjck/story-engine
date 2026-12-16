@@ -4,7 +4,8 @@ var profile = (function(){
         releaseDir: "../",
         releaseName: "app_build",
         action: "release",
-    
+        layerOptimize : false,
+
     staticHasFeatures: {
       "config-deferredInstrumentation": 0,
       "config-dojo-loader-catches": 0,
@@ -59,7 +60,7 @@ var profile = (function(){
             name: "pdf",
             location: "pdf"
         }],
-    
+
     defaultConfig: {
       hasCache:{
         "dojo-built": 1,
@@ -70,7 +71,7 @@ var profile = (function(){
       },
       async: 1
     },
-    
+
     layers: {
       "app/App": {
         include: [  "app/App",

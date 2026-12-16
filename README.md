@@ -252,7 +252,7 @@ In the case of multi-language (__Langs size > 1), several Excel files must be in
 !-- to modify for prod -->
 <!-- <script src="assets/app_src/config/dojoConfig.js"></script> -->
 <!-- <script data-dojo-config="async: true" src="assets/app_src/dojo/dojo/dojo.js"></script> -->
-<script data-dojo-config="async: true" src="assets/app/App.js.uncompressed.js"></script>
+<script data-dojo-config="async: true" src="assets/app/App.js"></script>
 ~~~~
 
 ### Clean and prepares the solution
@@ -305,14 +305,14 @@ Package folder in `app_src/` | Description
 !-- to modify for prod -->
 <!-- <script src="assets/app_src/config/dojoConfig.js"></script> -->
 <!-- <script data-dojo-config="async: true" src="assets/app_src/dojo/dojo/dojo.js"></script> -->
-<script data-dojo-config="async: true" src="assets/app/App.js.uncompressed.js"></script>
+<script data-dojo-config="async: true" src="assets/app/App.js"></script>
 ~~~~
 
 A Windows batch file is ready to use to recompile the source: open a cmd console and launch `SOURCE/assets/app_src/COMPILE.BAT` (For Linux / Mac users you can find .sh scripts as well in `app_src/dojo/util/buildscripts/`)
 
-This will compile the `app_src/` files into a new file in `app/App.js.uncompressed.js`.
+This will compile the `app_src/` files into a new file in `app/App.js`.
 
-> Please be advised that the generated file is in an uncompressed state, and the minified version of App.js has been omitted due to potential compatibility issues with certain modern browsers arising from Dojo's minimization process compounded by the inclusion of jQuery syntax. Should you desire a minified version, you have the option to employ a minification tool of your choosing.
+> Please be advised that the generated file is not minified: Dojo's minification step is disabled (`layerOptimize: false` in `app_src/project.profile.js`) because it fails on this code base. Should you desire a minified version, you have the option to employ a minification tool of your choosing.
 
 ---
 

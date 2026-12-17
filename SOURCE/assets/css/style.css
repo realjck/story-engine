@@ -238,6 +238,7 @@ label{
 .btn{
   max-width: 100%;
   white-space: inherit;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s, box-shadow 0.2s;
 }
 
 .btn > img {
@@ -257,6 +258,7 @@ BOOTSTRAP OVERRIDES
   color: #ecf0f1;
   text-shadow: none;
   opacity: 0.7;
+  transition: color 0.2s, opacity 0.2s;
 }
 
 .bootstrap-dialog .modal-header .close:hover,

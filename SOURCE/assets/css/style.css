@@ -247,6 +247,7 @@ label{
 .btn{
   max-width: 100%;
   white-space: inherit;
+  font-weight: 600; /* synthetic bold: no semibold font file */
   transition: background-color 0.2s, border-color 0.2s, color 0.2s, box-shadow 0.2s;
 }
 

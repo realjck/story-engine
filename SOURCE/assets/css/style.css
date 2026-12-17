@@ -7,6 +7,14 @@
 /*
 MAIN STYLE
 */
+:root {
+  --accent: #fdca00;
+  --on-accent: #161616;        /* text on accent backgrounds */
+  --accent-dark: #241f0a;      /* accent-tinted dark surface */
+  --accent-darker: #171404;
+  --accent-muted-text: #e3dcc4;
+}
+
 * {
   margin: 0;
 }
@@ -44,8 +52,8 @@ LANDING PAGE (SR VERSION CHOICE)
 }
 
 .launch-card-classique {
-  border: 2px solid #3aa8e0;
-  background-color: #11263a;
+  border: 2px solid var(--accent);
+  background-color: var(--accent-dark);
 }
 
 .launch-card-header {
@@ -75,7 +83,7 @@ LANDING PAGE (SR VERSION CHOICE)
 }
 
 .launch-card-classique p {
-  color: #c4d3e0;
+  color: var(--accent-muted-text);
 }
 
 .launch-badge {
@@ -119,15 +127,15 @@ LANDING PAGE (SR VERSION CHOICE)
 }
 
 .launch-card-classique .launch-button {
-  border-color: #3aa8e0;
-  background-color: #0c1c2c;
+  border-color: var(--accent);
+  background-color: var(--accent-darker);
   color: #fff;
 }
 
 .launch-card:hover .launch-button {
-  border-color: #3aa8e0;
-  background-color: #1f6fa8;
-  color: #fff;
+  border-color: var(--accent);
+  background-color: var(--accent);
+  color: var(--on-accent);
 }
 
 .launch-button:focus {
@@ -135,7 +143,7 @@ LANDING PAGE (SR VERSION CHOICE)
 }
 
 .launch-button:focus-visible {
-  outline: 3px solid #3aa8e0;
+  outline: 3px solid var(--accent);
   outline-offset: 3px;
 }
 
@@ -191,9 +199,10 @@ SR SPECIFIC
 }
 
 #module_sr .btn-primary:focus, #module_sr .btn-primary:hover {
-  background-color: #1f6fa8;
-  border-color: #3aa8e0;
-  box-shadow: 0 0 0 1px #3aa8e0; /* 2px ring with the 1px border, no layout shift */
+  background-color: var(--accent);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent); /* 2px ring with the 1px border, no layout shift */
+  color: var(--on-accent);
 }
 
 h2, h3, h4, h5, h6 {
@@ -285,10 +294,10 @@ BOOTSTRAP OVERRIDES
 }
 
 .btn:hover, .btn:active:focus, .btn-primary:hover, .btn-primary:focus {
-  background-color: #1f6fa8;
-  border-color: #3aa8e0;
-  box-shadow: 0 0 0 1px #3aa8e0; /* 2px ring with the 1px border, no layout shift */
-  color: #ecf0f1;
+  background-color: var(--accent);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent); /* 2px ring with the 1px border, no layout shift */
+  color: var(--on-accent);
 }
 
 .img-responsive {
@@ -354,7 +363,7 @@ input[type="radio"] + .label-text:before{
 
 input[type="radio"]:checked + .label-text:before{
   content: "\f192";
-  color: #3aa8e0;
+  color: var(--accent);
   animation: effect 250ms ease-in;
 }
 
@@ -385,8 +394,8 @@ input[type="radio"]:disabled + .label-text:before{
 }
 
 .question-block:focus-within {
-  border-color: #3aa8e0;
-  box-shadow: 0 0 0 4px rgba(58,168,224,0.14);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 4px rgba(253, 202, 0, 0.14);
 }
 
 legend#sr-quiz-question {
@@ -414,8 +423,8 @@ legend#sr-quiz-question {
   color: white;
 }
 .btn-custom:hover, .btn-custom:focus-within {
-  background-color: #1f6fa8;
-  color: white;
+  background-color: var(--accent);
+  color: var(--on-accent);
 }
 
 .btn svg {

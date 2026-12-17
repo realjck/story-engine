@@ -134,6 +134,33 @@ var resumeAudioContext = function () {
 };
 window.addEventListener("click", resumeAudioContext);
 
+// Keeps the audio output awake between sounds: during silences, Chrome and
+// some devices (Bluetooth, HDMI) put the output to sleep, and the next sound
+// then fades in. A 20 Hz tone at -60 dBFS is inaudible but is not digital
+// silence. Its own context, so SoundJS resets never touch it. Started on a
+// user gesture (autoplay policy); resumed if the browser suspended it.
+var _keepAliveContext = null;
+
+var keepAudioOutputAwake = function () {
+  if (_keepAliveContext == null) {
+    var AudioCtx = window.AudioContext || window.webkitAudioContext;
+    if (!AudioCtx) return;
+    _keepAliveContext = new AudioCtx();
+    var osc = _keepAliveContext.createOscillator();
+    var gain = _keepAliveContext.createGain();
+    osc.frequency.value = 20;
+    gain.gain.value = 0.001;
+    osc.connect(gain);
+    gain.connect(_keepAliveContext.destination);
+    osc.start(0);
+  }
+  if (_keepAliveContext.state !== "running") {
+    _keepAliveContext.resume();
+  }
+};
+window.addEventListener("click", keepAudioOutputAwake);
+window.addEventListener("keydown", keepAudioOutputAwake);
+
 
 function launch(){
   // LANG SELECTION ?

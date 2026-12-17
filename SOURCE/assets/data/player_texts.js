@@ -7,14 +7,13 @@
 var __gtexts = {}
 
 __gtexts.fr = {
-  "titre"     : "Titre du module",
+  "titre"     : "Présentation du Story Engine",// Titre à remplacer
   "launch1"   : "Bienvenue dans cette formation !",
-  "launch2"   : "Ce e-learning a été développé afin d'être accessible au plus grand nombre.",
+  "launch2"   : "Cet e-learning a été développé afin d'être accessible au plus grand nombre.",
   "launch_sr_badge"     : "Pour personnes malvoyantes",
   "launch_sr_title"     : "Version accessible",
   "launch_sr_desc"      : "Lecteurs d'écran",
   "launch_sr_bt"        : "Démarrer la version accessible",
-  "launch_classique_badge"  : "Version standard recommandée",
   "launch_classique_title"  : "Version classique",
   "launch_classique_desc"   : "Version standard, vidéo & audio",
   "launch_classique_bt"     : "Démarrer la version classique",
@@ -81,7 +80,6 @@ __gtexts.en = {
   "launch_sr_title"     : "Accessible version",
   "launch_sr_desc"      : "Screen readers",
   "launch_sr_bt"        : "Start the accessible version",
-  "launch_classique_badge"  : "Recommended standard version",
   "launch_classique_title"  : "Classic version",
   "launch_classique_desc"   : "Standard version, video & audio",
   "launch_classique_bt"     : "Start the classic version",

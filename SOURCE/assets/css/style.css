@@ -40,6 +40,7 @@ LANDING PAGE (SR VERSION CHOICE)
   border: 1px solid #333;
   background-color: #161616;
   font-family: "Quicksand Medium", sans-serif;
+  cursor: pointer;
 }
 
 .launch-card-classique {
@@ -88,15 +89,6 @@ LANDING PAGE (SR VERSION CHOICE)
   font-size: 14px;
 }
 
-/* thicker border: shift by 1px to align with the other badge */
-.launch-card-classique .launch-badge {
-  top: 11px;
-  right: 11px;
-  background-color: #1c4566;
-  color: #d6e9f8;
-  text-transform: uppercase;
-}
-
 .launch-button {
   display: flex;
   align-items: center;
@@ -118,20 +110,23 @@ LANDING PAGE (SR VERSION CHOICE)
   flex-shrink: 0;
 }
 
-.launch-button:hover {
-  border-color: #999;
-  background-color: #262626;
+/* stretch the button's hit area over the whole card */
+.launch-button::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 10px;
 }
 
 .launch-card-classique .launch-button {
-  border-color: #fff;
-  background-color: #fff;
-  color: #0c1c2c;
-}
-
-.launch-card-classique .launch-button:hover {
   border-color: #3aa8e0;
   background-color: #0c1c2c;
+  color: #fff;
+}
+
+.launch-card:hover .launch-button {
+  border-color: #3aa8e0;
+  background-color: #1f6fa8;
   color: #fff;
 }
 

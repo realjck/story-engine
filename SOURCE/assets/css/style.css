@@ -260,7 +260,7 @@ label{
 BOOTSTRAP OVERRIDES
 */
 .bootstrap-dialog.type-primary .modal-header {
-  background-color: #1f6fa8;
+  background-color: #333;
   color: #ecf0f1;
 }
 
